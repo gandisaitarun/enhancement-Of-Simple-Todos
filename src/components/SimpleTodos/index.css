@@ -1,47 +1,44 @@
-/* Write your CSS here */
-.todoApp-container {
+.container {
+  background-color: #ffc2a0;
+  /* height: 100vh; */
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
-  background-color: #ffc2a0;
+  min-height: 100vh;
 }
-
-.container {
+.inner-container {
+  background-color: white;
+  margin: 10px;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
-  background-color: #ffffff;
-  border-radius: 12px;
-  width: 70%;
-  max-width: 1130px;
-  padding: 20px;
-  margin-top: 40px;
-  margin-bottom: 40px;
+  width: 98%;
+  border-radius: 20px;
 }
-@media screen and (min-width: 786px) {
-  .container {
-    width: 80%;
-    margin-top: 44px;
-    margin-bottom: 44px;
+@media screen and (min-width: 768px) {
+  .inner-container {
+    padding: 48px;
+    margin-top: 96px;
+    margin-bottom: 96px;
   }
 }
 .heading {
-  color: #ff8542;
-  font-size: 38px;
-  font-weight: 500;
-  margin-top: 14px;
-  margin-bottom: 16px;
+  font-size: 30px;
   font-family: 'Roboto';
+  color: #ff8542;
+  text-align: center;
+  font-weight: 700;
+  margin-top: 12px;
+  margin-bottom: 16px;
 }
-@media screen and (min-width: 786px) {
+@media screen and (min-width: 768px) {
   .heading {
-    font-size: 45px;
-    font-family: 'Roboto';
-    font-weight: bold;
+    font-size: 48px;
+    margin-top: 32px;
+    margin-bottom: 48px;
   }
 }
-.unordered-list {
-  font-family: 'Roboto';
+.todos-list {
   padding-left: 0px;
 }
